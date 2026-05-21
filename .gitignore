@@ -32,3 +32,4 @@ build/
 
 # OS
 Thumbs.db
+oryx-manifest.toml
